@@ -1,0 +1,8 @@
+docs
+design-backups
+scripts
+.taste-skill
+AGENTS.md
+*.log
+.env*
+.vercel
